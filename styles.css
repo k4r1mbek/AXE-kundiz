@@ -13,7 +13,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 2rem;
+  padding: 1rem;
   border-bottom: 1px solid #000000;
   background-color: #000000;
 }
@@ -30,20 +30,27 @@ header {
   font-size: 2rem;
   letter-spacing: 2px;
   text-transform: uppercase;
-  color: black;
-}
-
-nav ul {
-  list-style: none;
-  display: flex;
-  gap: 2rem;
-}
-
-nav a {
-  text-decoration: none;
   color: #ffffff;
-  font-weight: 500;
 }
+
+    .nav-left {
+      position: absolute;
+      left: 100px;
+      display: flex;
+      gap: 15px;
+      color: #ffffff;
+    }
+
+    .nav-left a, .nav-right a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 20px;
+    }
+
+    .nav-right {
+      display: flex;
+      gap: 15px;
+    }
 
 .hero {
   text-align: center;
